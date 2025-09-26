@@ -1,0 +1,148 @@
+[
+  {
+    "id": 1,
+    "Player_image": "https://i.ibb.co.com/bjrckJCG/shakib.jpg",
+    "Player_name": "Shakib Al Hasan",
+    "Player_country": "Bangladesh",
+    "flag": "https://flagcdn.com/w40/bd.png",
+    "Player_role": "All-rounder",
+    "rating": 9.5,
+    "batting_style": "Left-hand bat",
+    "balling_style": "Slow left-arm orthodox",
+    "price": "120000 USD"
+  },
+  {
+    "id": 2,
+    "Player_image": "https://i.ibb.co.com/jcrf6Vy/musfic.jpg",
+    "Player_name": "Mushfiqur Rahim",
+    "Player_country": "Bangladesh",
+    "flag": "https://flagcdn.com/w40/bd.png",
+    "Player_role": "Wicket-keeper batsman",
+    "rating": 8.9,
+    "batting_style": "Right-hand bat",
+    "balling_style": "N/A",
+    "price": "100000 USD"
+  },
+  {
+    "id": 3,
+    "Player_image": "https://i.ibb.co.com/7dMq51tR/mostafizur.jpg",
+    "Player_name": "Mustafizur Rahman",
+    "Player_country": "Bangladesh",
+    "flag": "https://flagcdn.com/w40/bd.png",
+    "Player_role": "Bowler",
+    "rating": 9.0,
+    "batting_style": "Left-hand bat",
+    "balling_style": "Left-arm fast-medium",
+    "price": "95000 USD"
+  },
+  {
+    "id": 4,
+    "Player_image": "https://i.ibb.co.com/pjGmWSHc/tamim.jpg",
+    "Player_name": "Tamim Iqbal",
+    "Player_country": "Bangladesh",
+    "flag": "https://flagcdn.com/w40/bd.png",
+    "Player_role": "Batsman",
+    "rating": 8.7,
+    "batting_style": "Left-hand bat",
+    "balling_style": "Right-arm offbreak",
+    "price": "110000 USD"
+  },
+  {
+    "id": 5,
+    "Player_image": "https://i.ibb.co.com/7dMrdnbT/russle.jpg",
+    "Player_name": "Andre Russell",
+    "Player_country": "West Indies",
+    "flag": "https://flagcdn.com/w40/jm.png",
+    "Player_role": "All-rounder",
+    "rating": 9.6,
+    "batting_style": "Right-hand bat",
+    "balling_style": "Right-arm fast",
+    "price": "150000 USD"
+  },
+  {
+    "id": 6,
+    "Player_image": "https://i.ibb.co.com/602WFMpg/gail.jpg",
+    "Player_name": "Chris Gayle",
+    "Player_country": "West Indies",
+    "flag": "https://flagcdn.com/w40/jm.png",
+    "Player_role": "Batsman",
+    "rating": 9.2,
+    "batting_style": "Left-hand bat",
+    "balling_style": "Right-arm offbreak",
+    "price": "140000 USD"
+  },
+  {
+    "id": 7,
+    "Player_image": "https://i.ibb.co.com/Vcdhp8XY/pollard.jpg",
+    "Player_name": "Kieron Pollard",
+    "Player_country": "West Indies",
+    "flag": "https://flagcdn.com/w40/jm.png",
+    "Player_role": "All-rounder",
+    "rating": 9.1,
+    "batting_style": "Right-hand bat",
+    "balling_style": "Right-arm medium-fast",
+    "price": "135000 USD"
+  },
+  {
+    "id": 8,
+    "Player_image": "https://i.ibb.co.com/HDbmkTdN/rashid-khan.jpg",
+    "Player_name": "Rashid Khan",
+    "Player_country": "Afghanistan",
+    "flag": "https://flagcdn.com/w40/af.png",
+    "Player_role": "Bowler",
+    "rating": 9.4,
+    "batting_style": "Right-hand bat",
+    "balling_style": "Legbreak googly",
+    "price": "145000 USD"
+  },
+  {
+    "id": 9,
+    "Player_image": "https://i.ibb.co.com/ZRQwHYG5/david-miller.jpg",
+    "Player_name": "David Miller",
+    "Player_country": "South Africa",
+    "flag": "https://flagcdn.com/w40/za.png",
+    "Player_role": "Batsman",
+    "rating": 8.8,
+    "batting_style": "Left-hand bat",
+    "balling_style": "N/A",
+    "price": "125000 USD"
+  },
+  {
+    "id": 10,
+    "Player_image": "https://i.ibb.co.com/fdM9NWQx/nabi.jpg",
+    "Player_name": "Mohammad Nabi",
+    "Player_country": "Afghanistan",
+    "flag": "https://flagcdn.com/w40/af.png",
+    "Player_role": "All-rounder",
+    "rating": 8.9,
+    "batting_style": "Right-hand bat",
+    "balling_style": "Right-arm offbreak",
+    "price": "105000 USD"
+  },
+  {
+    "id": 11,
+    "Player_image": "https://i.ibb.co.com/wrBdNSLX/sam-curran.jpg",
+    "Player_name": "Sam Curran",
+    "Player_country": "England",
+    "flag": "https://flagcdn.com/w40/gb.png",
+    "Player_role": "All-rounder",
+    "rating": 8.6,
+    "batting_style": "Left-hand bat",
+    "balling_style": "Left-arm medium-fast",
+    "price": "130000 USD"
+  },
+  {
+    "id": 12,
+    "Player_image": "https://i.ibb.co.com/b5cmhzzP/nabiulla-zadran.jpg",
+    "Player_name": "Najibullah Zadran",
+    "Player_country": "Afghanistan",
+    "flag": "https://flagcdn.com/w40/af.png",
+    "Player_role": "Batsman",
+    "rating": 8.3,
+    "batting_style": "Left-hand bat",
+    "balling_style": "Right-arm offbreak",
+    "price": "90000 USD"
+  }
+]
+
+

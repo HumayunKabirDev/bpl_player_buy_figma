@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-sora: "Sora", sans-serif; 
+  --font-inter: "Inter", sans-serif; 
+}
